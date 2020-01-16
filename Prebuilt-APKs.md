@@ -3,3 +3,5 @@
 They can be downloaded as indicated in this picture: 
 
 [[images/github-actions-artifacts.png|width=800px]]
+
+Then unzip and install both APKs.
