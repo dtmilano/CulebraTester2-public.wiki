@@ -1,0 +1,10 @@
+To start CulebraTester2 server you can just copy and paste
+
+```
+bash <(curl -sL https://git.io/JT5nc) start-server
+```
+
+and the server starts like this
+
+
+[[images/culebratester2-start-server.gif|width=800px]]
