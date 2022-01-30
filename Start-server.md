@@ -1,4 +1,4 @@
-To start CulebraTester2 server you can just copy and paste
+Once you have a device or emulator connected via `adb`, start CulebraTester2 server you can just copy and paste
 
 ```
 bash <(curl -sL https://git.io/JT5nc) start-server
