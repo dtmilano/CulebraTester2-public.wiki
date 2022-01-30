@@ -8,3 +8,10 @@ and the server starts like this
 
 
 [[images/culebratester2-start-server.gif|width=800px]]
+
+
+Alternative if you checked out the source you can run
+
+```
+./culebratester2 start-server
+```
