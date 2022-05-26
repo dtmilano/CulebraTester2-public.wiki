@@ -26,3 +26,5 @@ When you start the server you can specify the port number as follows
 ```
 
 and as there are many devices connected you have to choose one from the list to forward the local port you mentioned in the command line (i.e. `6543`) to the remote port on that android device.
+
+See https://stackoverflow.com/a/72313640/236465
