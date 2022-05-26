@@ -15,3 +15,14 @@ Alternative if you checked out the source you can run
 ```
 ./culebratester2 start-server
 ```
+
+# Connecting multiple devices
+If you have multiple devices connected they should use a different port each.
+
+When you start the server you can specify the port number as follows
+
+```
+./culebratester2 start-server --local-port 6543
+```
+
+and as there are many devices connected you have to choose one from the list to forward the local port you mentioned in the command line (i.e. `6543`) to the remote port on that android device.
