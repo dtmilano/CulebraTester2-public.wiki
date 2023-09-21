@@ -29,4 +29,4 @@ and as there are many devices connected you have to choose one from the list to 
 
 See https://stackoverflow.com/a/72313640/236465
 
-Also, there is an example script using multiple devices connected at [battery-status-multi-device].(https://github.com/dtmilano/AndroidViewClient/blob/master/examples/helper/battery-status-multi-device)
+Also, there is an example script using multiple devices connected at [battery-status-multi-device](https://github.com/dtmilano/AndroidViewClient/blob/master/examples/helper/battery-status-multi-device).
