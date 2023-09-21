@@ -28,3 +28,5 @@ When you start the server you can specify the port number as follows
 and as there are many devices connected you have to choose one from the list to forward the local port you mentioned in the command line (i.e. `6543`) to the remote port on that android device.
 
 See https://stackoverflow.com/a/72313640/236465
+
+Also, there is an example script using multiple devices connected at [battery-status-multi-device].(https://github.com/dtmilano/AndroidViewClient/blob/master/examples/helper/battery-status-multi-device)
