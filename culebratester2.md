@@ -24,3 +24,10 @@ optional arguments:
  -v, --verbose                prints verbose output
  -s, --serialno SERIALNO      use the specific device
 ```
+
+# Local execution
+If you have cloned the repo you'll have the script and you can just run it as
+
+```
+./culebratester2 --help
+```
